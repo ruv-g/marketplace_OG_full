@@ -1,0 +1,16 @@
+material,category,refurb_status,image_file,component_type,fair_market_value,co2_saved
+Seat Fabric A,Seats & Textiles,"Refurbished, ready for sale",seat_fabric_a.jpg,Business Class Seat,4200,380
+Seat Fabric B,Seats & Textiles,"Refurbished, ready for sale",seat_fabric_b.jpg,Business Class Seat,3900,350
+Plastic Panel C,Plastics,Serviceable,plastic_panel_c.jpg,Sidewall Panel,600,95
+Composite Panel D,Composites,Overhauled,composite_panel_d.jpg,Monument Panel,1400,210
+Overhead Bin E,Monuments,Serviceable,overhead_bin_e.jpg,Overhead Stowage Bin,3200,420
+Carpet F,Seats & Textiles,Good,carpet_f.jpg,Cabin Carpet,150,60
+Seat Cushion G,Seats & Textiles,"Refurbished, ready for sale",seat_cushion_g.jpg,Seat Bottom Cushion,260,110
+Wall Panel H,Composites,Serviceable,wall_panel_h.jpg,Bulkhead Panel,820,175
+Tray Table I,Plastics,Good,tray_table_i.jpg,Tray Table,85,40
+Window Shade J,Plastics,Good,window_shade_j.jpg,Window Shade,55,30
+Curtain K,Seats & Textiles,Good,curtain_k.jpg,Cabin Curtain,75,25
+Light Panel L,Electrical & Lighting,Serviceable,light_panel_l.jpg,Ceiling Light Panel,110,50
+Galley Module M,Monuments,Overhauled,galley_module_m.jpg,Galley Module,7200,520
+Lavatory N,Monuments,Serviceable,lavatory_n.jpg,Lavatory Assembly,3900,340
+Flooring O,Flooring,Good,flooring_o.jpg,Floor Panel,980,180
